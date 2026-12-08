@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Site2App \u2014 GitHub APK Builder",
+  "version": "0.1.0",
+  "description": "Build a live-website Android APK using GitHub Actions.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://api.github.com/*"
+  ],
+  "browser_action": {
+    "default_title": "Build this site as an APK",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

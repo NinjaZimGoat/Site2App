@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Site2App settings</title><link rel="stylesheet" href="style.css"></head>
+<body><h1>GitHub connection</h1>
+<p class="muted">Use a fine-grained token restricted to this repository. Required: Actions read/write. Recommended: Contents read-only and Metadata read-only.</p>
+<label>GitHub owner<input id="owner" value="NinjaZimGoat"></label>
+<label>Repository<input id="repo" value="Site2App"></label>
+<label>Branch<input id="branch" value="main"></label>
+<label>Workflow filename<input id="workflow" value="build-site-apk.yml"></label>
+<label>Fine-grained token<input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+<button id="save">Save settings</button><p id="status" role="status"></p><script src="options.js"></script></body></html>
